@@ -5,7 +5,12 @@
       "Bash(bash .specify/scripts/bash/create-new-feature.sh \"Build a 2-page demo website \\(Sign In + User Profile\\) implementing an existing Figma design. Auth is simulated by an in-memory mock module with hardcoded demo credentials — no backend required. The Figma MCP connection is used during development to read design tokens and component specs with pixel accuracy.\" --json --short-name \"signin-profile-demo\"  \"Sign In and User Profile demo pages\")",
       "Bash(git -C \"c:/deleteme/ctm__fe_sdd_demo\" branch -a)",
       "Bash(git -C \"c:/deleteme/ctm__fe_sdd_demo\" status)",
-      "Bash(bash .specify/scripts/bash/update-agent-context.sh claude)"
+      "Bash(bash .specify/scripts/bash/update-agent-context.sh claude)",
+      "Bash(bash .specify/scripts/bash/check-prerequisites.sh --json --require-tasks --include-tasks)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx eslint:*)",
+      "Bash(npm run:*)"
     ]
   }
 }

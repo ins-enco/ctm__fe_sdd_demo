@@ -1,0 +1,128 @@
+.card {
+  position: relative;
+  border-radius: 12px;
+  padding: 20px 30px;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Large variant — Total Equity */
+.large {
+  width: 370px;
+  min-height: 125px;
+  border: 1px solid var(--color-modal-stroke);
+  background: linear-gradient(
+    -62.97deg,
+    rgba(18, 21, 38, 0.15) 23.4%,
+    rgba(41, 46, 82, 0.5) 88%
+  );
+  justify-content: center;
+}
+
+.large .label {
+  font-size: var(--font-size-12);
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: var(--color-text-80);
+  text-transform: uppercase;
+  font-family: var(--font-family);
+}
+
+.large .valueRow {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.large .value {
+  font-family: var(--font-family);
+  font-size: var(--font-size-38);
+  font-weight: 600;
+  color: var(--color-text-100);
+  line-height: 1;
+}
+
+.large .unit {
+  font-family: var(--font-family);
+  font-size: var(--font-size-24);
+  font-weight: 600;
+  color: var(--color-text-80);
+}
+
+/* Small variant — Accounts, P/L, Profit */
+.small {
+  width: 225px;
+  min-height: 80px;
+  border: 1px solid var(--color-dark-60);
+  background: rgba(6, 6, 13, 0.01);
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+}
+
+.iconArea {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  background: var(--color-dark-60-op70);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconArea img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.smallContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.small .label {
+  font-family: var(--font-family);
+  font-size: var(--font-size-12);
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: var(--color-text-60);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.small .valueRow {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.small .value {
+  font-family: var(--font-family);
+  font-size: var(--font-size-22);
+  font-weight: 600;
+  color: var(--color-text-100);
+  line-height: 1;
+}
+
+.small .unit {
+  font-family: var(--font-family);
+  font-size: var(--font-size-16);
+  font-weight: 400;
+  color: var(--color-text-60);
+}
+
+@media (max-width: 1023px) {
+  .large {
+    width: 100%;
+  }
+  .small {
+    width: 100%;
+    min-width: 180px;
+  }
+}

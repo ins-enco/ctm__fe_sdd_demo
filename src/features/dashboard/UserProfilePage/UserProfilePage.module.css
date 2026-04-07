@@ -1,0 +1,395 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--color-dark-90);
+}
+
+/* ── Sidebar ─────────────────────────────────────────────── */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 72px;
+  height: 100vh;
+  background: var(--color-dark-80);
+  box-shadow: var(--shadow-z10);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 10;
+}
+
+.sidebarLogo {
+  width: 54px;
+  height: 54px;
+  background: var(--color-dark-60-op70);
+  border-radius: 8px;
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.sidebarLogo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.sidebarNav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  flex: 1;
+  justify-content: center;
+}
+
+.navBtn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.navBtnActive {
+  background: var(--color-blue-90);
+  border-radius: 8px;
+  box-shadow: var(--shadow-z10);
+  padding: 8px;
+}
+
+.navBtnInactive {
+  background: transparent;
+  border-radius: 24px;
+  padding: 8px;
+}
+
+.navBtnInactive:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.navIcon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* ── Main content ────────────────────────────────────────── */
+.main {
+  margin-left: 72px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ── Top header bar ──────────────────────────────────────── */
+.header {
+  position: relative;
+  height: 54px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 48px;
+}
+
+.headerBg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.userMenu {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--color-dark-80);
+  border: 1px solid var(--color-dark-70);
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: var(--shadow-z10);
+}
+
+.langSelector {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-family);
+  font-size: var(--font-size-14);
+  font-weight: 600;
+  color: var(--color-text-80);
+  cursor: pointer;
+}
+
+.langFlag {
+  width: 20px;
+  height: 14px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.menuDivider {
+  width: 1px;
+  height: 24px;
+  background: var(--color-dark-70);
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.avatarCircle {
+  width: 32px;
+  height: 32px;
+  background: var(--color-blue-60);
+  border-radius: 8px;
+  box-shadow: var(--shadow-blue-btn);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-family);
+  font-size: var(--font-size-14);
+  font-weight: 500;
+  color: var(--color-text-100);
+  letter-spacing: 0.56px;
+}
+
+/* ── Content area ────────────────────────────────────────── */
+.content {
+  flex: 1;
+  padding: 62px 48px 0 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Hero card ───────────────────────────────────────────── */
+.heroCard {
+  position: relative;
+  width: 100%;
+  min-height: 580px;
+  background: linear-gradient(to bottom, var(--color-dark-80) 20%, var(--color-dark-90) 85%);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.heroBlurCircle {
+  position: absolute;
+  top: -80px;
+  left: -80px;
+  width: 300px;
+  height: 300px;
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.heroWelcome {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.heroSubtitle {
+  font-family: var(--font-family);
+  font-size: var(--font-size-28);
+  font-weight: 700;
+  line-height: var(--line-height-display);
+  color: var(--color-text-100);
+}
+
+.heroName {
+  font-family: var(--font-family);
+  font-size: var(--font-size-46);
+  font-weight: 700;
+  line-height: var(--line-height-display);
+  color: var(--color-text-100);
+}
+
+/* ── View toggle ─────────────────────────────────────────── */
+.viewToggle {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  background: var(--color-dark-80);
+  border: 1px solid var(--color-dark-50);
+  border-radius: 7px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.toggleBtn {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.toggleBtnActive {
+  background: var(--color-dark-70);
+}
+
+.toggleBtnInactive {
+  background: transparent;
+}
+
+.toggleIcon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+/* ── Stats row ───────────────────────────────────────────── */
+.statsRow {
+  position: absolute;
+  bottom: 30px;
+  left: 40px;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* ── Accounts panel ──────────────────────────────────────── */
+.accountsPanel {
+  position: relative;
+  width: 100%;
+  min-height: 392px;
+  background: var(--color-dark-90);
+  border: 1px solid var(--color-dark-70);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.accountsBlurCircle {
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 300px;
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+.emptyCta {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.addButton {
+  width: 58px;
+  height: 58px;
+  background: var(--color-blue-90-op40);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: default;
+}
+
+.addButton img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.addLabel {
+  font-family: var(--font-family);
+  font-size: var(--font-size-18);
+  font-weight: 600;
+  line-height: var(--line-height-display);
+  color: var(--color-text-80);
+  text-align: center;
+  max-width: 207px;
+}
+
+/* ── Footer ──────────────────────────────────────────────── */
+.footerWrapper {
+  margin-top: auto;
+}
+
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 1439px) {
+  .content {
+    padding: 62px 32px 0 32px;
+  }
+
+  .statsRow {
+    left: 24px;
+    right: 24px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .content {
+    padding: 62px 20px 0 20px;
+  }
+
+  .statsRow {
+    position: static;
+    margin: 160px 20px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .heroCard {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 767px) {
+  .sidebar {
+    display: none;
+  }
+
+  .main {
+    margin-left: 0;
+  }
+
+  .header {
+    padding: 0 16px;
+  }
+
+  .content {
+    padding: 16px 12px 0 12px;
+  }
+
+  .statsRow {
+    grid-template-columns: 1fr;
+    margin: 120px 12px 12px;
+  }
+}
