@@ -1,6 +1,6 @@
 # ctm__fe_sdd_demo Development Guidelines
 
-Auto-generated from all feature plans. Last updated: 2026-04-07
+Auto-generated from all feature plans. Last updated: 2026-04-16
 
 ## Active Technologies
 
