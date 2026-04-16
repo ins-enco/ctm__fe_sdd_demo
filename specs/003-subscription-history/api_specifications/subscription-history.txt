@@ -1,0 +1,1165 @@
+/api/subscription-history
+
+Parameters
+Cancel
+Name	Description
+page
+integer($int32)
+(query)
+page
+pageSize
+integer($int32)
+(query)
+pageSize
+query
+string
+(query)
+query
+statusFilter
+string
+(query)
+statusFilter
+fromDate
+string($date-time)
+(query)
+fromDate
+toDate
+string($date-time)
+(query)
+toDate
+orderBy
+string
+(query)
+orderBy
+orderDirection
+string
+(query)
+orderDirection
+
+Responses
+Curl
+
+curl -X 'GET' \
+  'http://10.27.101.141:5115/api/subscription-history' \
+  -H 'accept: */*'
+Request URL
+http://10.27.101.141:5115/api/subscription-history
+Server response
+Code	Details
+200	
+Response body
+
+{
+  "items": [
+    {
+      "id": 1,
+      "timestamp": "2026-04-13T10:30:00",
+      "clientName": "Jörg Müller",
+      "accountNumber": "ACC-001",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 12500,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-04-12T15:45:00",
+      "clientName": "Renée Dupont",
+      "accountNumber": "ACC-002",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 8750.5,
+      "equityDisconnect": 8900,
+      "actionType": "Unsubscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-04-12T09:00:00",
+      "clientName": "李伟",
+      "accountNumber": "ACC-003",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 5000,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-04-11T17:20:00",
+      "clientName": "Hans Mueller",
+      "accountNumber": "ACC-001",
+      "strategyName": "Quantum Flux",
+      "equityConnect": 12000,
+      "equityDisconnect": 12450,
+      "actionType": "Unsubscribe",
+      "status": "Inactive"
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-04-11T11:10:00",
+      "clientName": "आरव पटेल",
+      "accountNumber": "ACC-004",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 9300.75,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-04-10T14:55:00",
+      "clientName": "王伟",
+      "accountNumber": "ACC-002",
+      "strategyName": "Neo Phoenix",
+      "equityConnect": 7200,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "New"
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-04-10T08:30:00",
+      "clientName": "Thierry Blanc",
+      "accountNumber": "ACC-003",
+      "strategyName": "Vortex Strategy",
+      "equityConnect": 4800,
+      "equityDisconnect": 4950,
+      "actionType": "Unsubscribe",
+      "status": "Terminated"
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-04-09T16:00:00",
+      "clientName": "Eve Hoang",
+      "accountNumber": "ACC-005",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 15000,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-04-09T10:45:00",
+      "clientName": "Diana Pham",
+      "accountNumber": "ACC-004",
+      "strategyName": "Delta Swing",
+      "equityConnect": 9100,
+      "equityDisconnect": 9250,
+      "actionType": "Unsubscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-04-08T13:30:00",
+      "clientName": "rcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdOzkVGrcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdO",
+      "accountNumber": "ACC-001",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 11800,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Connecting"
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-04-08T09:15:00",
+      "clientName": "Wolfgang Schmidt",
+      "accountNumber": "ACC-002",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 8000,
+      "equityDisconnect": 8100,
+      "actionType": "Unsubscribe",
+      "status": "Withdraw"
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-04-07T15:00:00",
+      "clientName": "Eve Hoang",
+      "accountNumber": "ACC-005",
+      "strategyName": "Horizon Wave",
+      "equityConnect": 14500,
+      "equityDisconnect": 14750,
+      "actionType": "Unsubscribe",
+      "status": "Active"
+    },
+    {
+      "id": 13,
+      "timestamp": "2026-04-07T11:20:00",
+      "clientName": "Min Wang",
+      "accountNumber": "ACC-006",
+      "strategyName": "Crystal Peak",
+      "equityConnect": 6500,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 14,
+      "timestamp": "2026-04-06T14:10:00",
+      "clientName": "Zoë François",
+      "accountNumber": "ACC-004",
+      "strategyName": "Delta Swing",
+      "equityConnect": 5200,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Inactive"
+    },
+    {
+      "id": 15,
+      "timestamp": "2026-04-06T08:45:00",
+      "clientName": "Diana Phạm",
+      "accountNumber": "ACC-004",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 9800,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 16,
+      "timestamp": "2026-04-05T17:30:00",
+      "clientName": "Frank Vu",
+      "accountNumber": "ACC-006",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 6300,
+      "equityDisconnect": 6450,
+      "actionType": "Unsubscribe",
+      "status": "Terminated"
+    },
+    {
+      "id": 17,
+      "timestamp": "2026-04-05T10:00:00",
+      "clientName": "Alice Tran",
+      "accountNumber": "ACC-001",
+      "strategyName": "Delta Swing",
+      "equityConnect": 12200,
+      "equityDisconnect": 12350,
+      "actionType": "Unsubscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 18,
+      "timestamp": "2026-04-04T16:20:00",
+      "clientName": "Pierre Duval",
+      "accountNumber": "ACC-005",
+      "strategyName": "Sentinel Flow",
+      "equityConnect": 14000,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "New"
+    },
+    {
+      "id": 19,
+      "timestamp": "2026-04-04T09:50:00",
+      "clientName": "Bob Nguyen",
+      "accountNumber": "ACC-002",
+      "strategyName": "Nexus Prime",
+      "equityConnect": 7800,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 20,
+      "timestamp": "2026-04-03T14:00:00",
+      "clientName": "Frank Vũ",
+      "accountNumber": "ACC-006",
+      "strategyName": "r2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw7IjUv6HiTu5GhSt4FgRs3EfQr2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw",
+      "equityConnect": 6100,
+      "equityDisconnect": 6200,
+      "actionType": "Unsubscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 21,
+      "timestamp": "2026-04-02T11:25:00",
+      "clientName": "Carlos López",
+      "accountNumber": "ACC-007",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 8900,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 22,
+      "timestamp": "2026-04-01T16:40:00",
+      "clientName": "Maria Garcia",
+      "accountNumber": "ACC-008",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 11200,
+      "equityDisconnect": 11350,
+      "actionType": "Unsubscribe",
+      "status": "Inactive"
+    },
+    {
+      "id": 23,
+      "timestamp": "2026-03-31T10:15:00",
+      "clientName": "João Silva",
+      "accountNumber": "ACC-009",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 7650,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 24,
+      "timestamp": "2026-03-30T14:50:00",
+      "clientName": "Svetlana Ivanov",
+      "accountNumber": "ACC-010",
+      "strategyName": "Delta Swing",
+      "equityConnect": 13400,
+      "equityDisconnect": 13550,
+      "actionType": "Unsubscribe",
+      "status": "Terminated"
+    },
+    {
+      "id": 25,
+      "timestamp": "2026-03-29T09:30:00",
+      "clientName": "rcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdOzkVGrcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdO",
+      "accountNumber": "ACC-001",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 6200,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "New"
+    },
+    {
+      "id": 26,
+      "timestamp": "2026-03-28T15:20:00",
+      "clientName": "Amara Okafor",
+      "accountNumber": "ACC-002",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 10100,
+      "equityDisconnect": 10250,
+      "actionType": "Unsubscribe",
+      "status": "Connecting"
+    },
+    {
+      "id": 27,
+      "timestamp": "2026-03-27T11:45:00",
+      "clientName": "Hassan Ahmed",
+      "accountNumber": "ACC-003",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 9500,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 28,
+      "timestamp": "2026-03-26T13:35:00",
+      "clientName": "Ingrid Larsson",
+      "accountNumber": "ACC-004",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 7100,
+      "equityDisconnect": 7250,
+      "actionType": "Unsubscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 29,
+      "timestamp": "2026-03-25T10:10:00",
+      "clientName": "Pavel Volkov",
+      "accountNumber": "ACC-005",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 14200,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 30,
+      "timestamp": "2026-03-24T16:55:00",
+      "clientName": "Élena Petrov",
+      "accountNumber": "ACC-006",
+      "strategyName": "r2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw7IjUv6HiTu5GhSt4FgRs3EfQr2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw",
+      "equityConnect": 8800,
+      "equityDisconnect": 9000,
+      "actionType": "Unsubscribe",
+      "status": "Withdraw"
+    },
+    {
+      "id": 31,
+      "timestamp": "2026-03-23T09:20:00",
+      "clientName": "Marcus Johnson",
+      "accountNumber": "ACC-007",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 5500,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 32,
+      "timestamp": "2026-03-22T14:05:00",
+      "clientName": "Natasha Kozlov",
+      "accountNumber": "ACC-008",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 11800,
+      "equityDisconnect": 12000,
+      "actionType": "Unsubscribe",
+      "status": "Inactive"
+    },
+    {
+      "id": 33,
+      "timestamp": "2026-03-21T11:30:00",
+      "clientName": "Omar Hassan",
+      "accountNumber": "ACC-009",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 6900,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Terminated"
+    },
+    {
+      "id": 34,
+      "timestamp": "2026-03-20T15:45:00",
+      "clientName": "Lucia Martino",
+      "accountNumber": "ACC-010",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 9300,
+      "equityDisconnect": 9450,
+      "actionType": "Unsubscribe",
+      "status": "Active"
+    },
+    {
+      "id": 35,
+      "timestamp": "2026-03-19T10:00:00",
+      "clientName": "Dmitri Sokolov",
+      "accountNumber": "ACC-001",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 12100,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 36,
+      "timestamp": "2026-03-18T16:20:00",
+      "clientName": "Victória Chen",
+      "accountNumber": "ACC-002",
+      "strategyName": "Delta Swing",
+      "equityConnect": 7400,
+      "equityDisconnect": 7600,
+      "actionType": "Unsubscribe",
+      "status": "New"
+    },
+    {
+      "id": 37,
+      "timestamp": "2026-03-17T12:35:00",
+      "clientName": "Klaus Mueller",
+      "accountNumber": "ACC-003",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 10500,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 38,
+      "timestamp": "2026-03-16T14:10:00",
+      "clientName": "Fatima Al-Rashid",
+      "accountNumber": "ACC-004",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 8200,
+      "equityDisconnect": 8350,
+      "actionType": "Unsubscribe",
+      "status": "Connecting"
+    },
+    {
+      "id": 39,
+      "timestamp": "2026-03-15T09:55:00",
+      "clientName": "Bruno Rossi",
+      "accountNumber": "ACC-005",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 11600,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 40,
+      "timestamp": "2026-03-14T15:30:00",
+      "clientName": "rcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdOzkVGrcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdO",
+      "accountNumber": "ACC-006",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 6800,
+      "equityDisconnect": 7000,
+      "actionType": "Unsubscribe",
+      "status": "Inactive"
+    },
+    {
+      "id": 41,
+      "timestamp": "2026-03-13T11:15:00",
+      "clientName": "Andre Santos",
+      "accountNumber": "ACC-007",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 9700,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 42,
+      "timestamp": "2026-03-12T13:50:00",
+      "clientName": "Helga Fischer",
+      "accountNumber": "ACC-008",
+      "strategyName": "Delta Swing",
+      "equityConnect": 13900,
+      "equityDisconnect": 14050,
+      "actionType": "Unsubscribe",
+      "status": "Terminated"
+    },
+    {
+      "id": 43,
+      "timestamp": "2026-03-11T10:25:00",
+      "clientName": "Rajesh Kumar",
+      "accountNumber": "ACC-009",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 5300,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 44,
+      "timestamp": "2026-03-10T15:40:00",
+      "clientName": "Giulia Rosso",
+      "accountNumber": "ACC-010",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 10900,
+      "equityDisconnect": 11050,
+      "actionType": "Unsubscribe",
+      "status": "Active"
+    },
+    {
+      "id": 45,
+      "timestamp": "2026-03-09T12:00:00",
+      "clientName": "Andréy Petrov",
+      "accountNumber": "ACC-001",
+      "strategyName": "r2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw7IjUv6HiTu5GhSt4FgRs3EfQr2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw",
+      "equityConnect": 8100,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "New"
+    },
+    {
+      "id": 46,
+      "timestamp": "2026-03-08T16:15:00",
+      "clientName": "Sofia Rossi",
+      "accountNumber": "ACC-002",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 12300,
+      "equityDisconnect": 12450,
+      "actionType": "Unsubscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 47,
+      "timestamp": "2026-03-07T11:50:00",
+      "clientName": "Sergei Volkov",
+      "accountNumber": "ACC-003",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 7200,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 48,
+      "timestamp": "2026-03-06T14:35:00",
+      "clientName": "Cristina Lopez",
+      "accountNumber": "ACC-004",
+      "strategyName": "Delta Swing",
+      "equityConnect": 9950,
+      "equityDisconnect": 10100,
+      "actionType": "Unsubscribe",
+      "status": "Withdraw"
+    },
+    {
+      "id": 49,
+      "timestamp": "2026-03-05T10:20:00",
+      "clientName": "Mikhail Sokolov",
+      "accountNumber": "ACC-005",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 11400,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Connecting"
+    },
+    {
+      "id": 50,
+      "timestamp": "2026-03-04T15:05:00",
+      "clientName": "rcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdOzkVGrcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdO",
+      "accountNumber": "ACC-006",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 6600,
+      "equityDisconnect": 6850,
+      "actionType": "Unsubscribe",
+      "status": "Inactive"
+    },
+    {
+      "id": 51,
+      "timestamp": "2026-03-03T12:30:00",
+      "clientName": "Ivan Petrov",
+      "accountNumber": "ACC-007",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 9200,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 52,
+      "timestamp": "2026-03-02T13:45:00",
+      "clientName": "Martina Bauer",
+      "accountNumber": "ACC-008",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 8500,
+      "equityDisconnect": 8700,
+      "actionType": "Unsubscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 53,
+      "timestamp": "2026-03-01T11:10:00",
+      "clientName": "Pavel Alexeev",
+      "accountNumber": "ACC-009",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 13100,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 54,
+      "timestamp": "2026-02-28T15:55:00",
+      "clientName": "Katrin Schmidt",
+      "accountNumber": "ACC-010",
+      "strategyName": "Delta Swing",
+      "equityConnect": 7800,
+      "equityDisconnect": 8000,
+      "actionType": "Unsubscribe",
+      "status": "Terminated"
+    },
+    {
+      "id": 55,
+      "timestamp": "2026-02-27T10:40:00",
+      "clientName": "Alexéi Kozlov",
+      "accountNumber": "ACC-001",
+      "strategyName": "r2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw7IjUv6HiTu5GhSt4FgRs3EfQr2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw",
+      "equityConnect": 10700,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 56,
+      "timestamp": "2026-02-26T14:20:00",
+      "clientName": "Simone Ferrari",
+      "accountNumber": "ACC-002",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 6400,
+      "equityDisconnect": 6600,
+      "actionType": "Unsubscribe",
+      "status": "New"
+    },
+    {
+      "id": 57,
+      "timestamp": "2026-02-25T12:50:00",
+      "clientName": "Yuri Semenov",
+      "accountNumber": "ACC-003",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 11900,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Inactive"
+    },
+    {
+      "id": 58,
+      "timestamp": "2026-02-24T16:35:00",
+      "clientName": "Francesca Russo",
+      "accountNumber": "ACC-004",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 9600,
+      "equityDisconnect": 9750,
+      "actionType": "Unsubscribe",
+      "status": "Active"
+    },
+    {
+      "id": 59,
+      "timestamp": "2026-02-23T11:05:00",
+      "clientName": "Oleg Smirnov",
+      "accountNumber": "ACC-005",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 5900,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 60,
+      "timestamp": "2026-02-22T15:25:00",
+      "clientName": "rcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdOzkVGrcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdO",
+      "accountNumber": "ACC-006",
+      "strategyName": "Delta Swing",
+      "equityConnect": 12700,
+      "equityDisconnect": 12850,
+      "actionType": "Unsubscribe",
+      "status": "Connecting"
+    },
+    {
+      "id": 61,
+      "timestamp": "2026-02-21T13:15:00",
+      "clientName": "Viktor Volkov",
+      "accountNumber": "ACC-007",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 8300,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 62,
+      "timestamp": "2026-02-20T10:50:00",
+      "clientName": "Margherita Boni",
+      "accountNumber": "ACC-008",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 10300,
+      "equityDisconnect": 10450,
+      "actionType": "Unsubscribe",
+      "status": "Active"
+    },
+    {
+      "id": 63,
+      "timestamp": "2026-02-19T14:40:00",
+      "clientName": "Gennady Maximov",
+      "accountNumber": "ACC-009",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 7600,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Withdraw"
+    },
+    {
+      "id": 64,
+      "timestamp": "2026-02-18T12:25:00",
+      "clientName": "Aurora Mancini",
+      "accountNumber": "ACC-010",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 11100,
+      "equityDisconnect": 11250,
+      "actionType": "Unsubscribe",
+      "status": "Terminated"
+    },
+    {
+      "id": 65,
+      "timestamp": "2026-02-17T11:20:00",
+      "clientName": "Stanísláv Orlov",
+      "accountNumber": "ACC-001",
+      "strategyName": "r2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw7IjUv6HiTu5GhSt4FgRs3EfQr2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw",
+      "equityConnect": 9400,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 66,
+      "timestamp": "2026-02-16T15:45:00",
+      "clientName": "Valentina Costa",
+      "accountNumber": "ACC-002",
+      "strategyName": "Delta Swing",
+      "equityConnect": 6900,
+      "equityDisconnect": 7100,
+      "actionType": "Unsubscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 67,
+      "timestamp": "2026-02-15T10:35:00",
+      "clientName": "Kirill Sokolov",
+      "accountNumber": "ACC-003",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 13300,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "New"
+    },
+    {
+      "id": 68,
+      "timestamp": "2026-02-14T16:10:00",
+      "clientName": "Rosalia Gallo",
+      "accountNumber": "ACC-004",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 8600,
+      "equityDisconnect": 8750,
+      "actionType": "Unsubscribe",
+      "status": "Active"
+    },
+    {
+      "id": 69,
+      "timestamp": "2026-02-13T12:55:00",
+      "clientName": "Leonid Petrov",
+      "accountNumber": "ACC-005",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 10200,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 70,
+      "timestamp": "2026-02-12T14:30:00",
+      "clientName": "Màrta Bellini",
+      "accountNumber": "ACC-006",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 7500,
+      "equityDisconnect": 7700,
+      "actionType": "Unsubscribe",
+      "status": "Inactive"
+    },
+    {
+      "id": 71,
+      "timestamp": "2026-02-11T11:40:00",
+      "clientName": "Sergei Ivanov",
+      "accountNumber": "ACC-007",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 12400,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 72,
+      "timestamp": "2026-02-10T13:20:00",
+      "clientName": "Elena Caruso",
+      "accountNumber": "ACC-008",
+      "strategyName": "Delta Swing",
+      "equityConnect": 9100,
+      "equityDisconnect": 9250,
+      "actionType": "Unsubscribe",
+      "status": "Connecting"
+    },
+    {
+      "id": 73,
+      "timestamp": "2026-02-09T10:10:00",
+      "clientName": "Vladimir Kuznetsov",
+      "accountNumber": "ACC-009",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 6100,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Terminated"
+    },
+    {
+      "id": 74,
+      "timestamp": "2026-02-08T15:50:00",
+      "clientName": "Giuliana Rossi",
+      "accountNumber": "ACC-010",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 11500,
+      "equityDisconnect": 11650,
+      "actionType": "Unsubscribe",
+      "status": "Active"
+    },
+    {
+      "id": 75,
+      "timestamp": "2026-02-07T12:25:00",
+      "clientName": "rcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdOzkVGrcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdO",
+      "accountNumber": "ACC-001",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 8700,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 76,
+      "timestamp": "2026-02-06T14:05:00",
+      "clientName": "Lucia Santoro",
+      "accountNumber": "ACC-002",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 10800,
+      "equityDisconnect": 10950,
+      "actionType": "Unsubscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 77,
+      "timestamp": "2026-02-05T11:35:00",
+      "clientName": "Igor Smirnov",
+      "accountNumber": "ACC-003",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 7300,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "New"
+    },
+    {
+      "id": 78,
+      "timestamp": "2026-02-04T16:20:00",
+      "clientName": "Antonella Rossi",
+      "accountNumber": "ACC-004",
+      "strategyName": "Delta Swing",
+      "equityConnect": 12600,
+      "equityDisconnect": 12750,
+      "actionType": "Unsubscribe",
+      "status": "Active"
+    },
+    {
+      "id": 79,
+      "timestamp": "2026-02-03T10:45:00",
+      "clientName": "Anatoly Lebedev",
+      "accountNumber": "ACC-005",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 5700,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Inactive"
+    },
+    {
+      "id": 80,
+      "timestamp": "2026-02-02T13:30:00",
+      "clientName": "Sabrína De Lucas",
+      "accountNumber": "ACC-006",
+      "strategyName": "r2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw7IjUv6HiTu5GhSt4FgRs3EfQr2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw",
+      "equityConnect": 9800,
+      "equityDisconnect": 10000,
+      "actionType": "Unsubscribe",
+      "status": "Withdraw"
+    },
+    {
+      "id": 81,
+      "timestamp": "2026-02-01T11:50:00",
+      "clientName": "Evgeny Popov",
+      "accountNumber": "ACC-007",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 14100,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 82,
+      "timestamp": "2026-01-31T15:15:00",
+      "clientName": "Serena Conte",
+      "accountNumber": "ACC-008",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 8900,
+      "equityDisconnect": 9050,
+      "actionType": "Unsubscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 83,
+      "timestamp": "2026-01-30T12:40:00",
+      "clientName": "Victor Orlov",
+      "accountNumber": "ACC-009",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 11300,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 84,
+      "timestamp": "2026-01-29T14:25:00",
+      "clientName": "Fabiana Basile",
+      "accountNumber": "ACC-010",
+      "strategyName": "Delta Swing",
+      "equityConnect": 6800,
+      "equityDisconnect": 7000,
+      "actionType": "Unsubscribe",
+      "status": "Terminated"
+    },
+    {
+      "id": 85,
+      "timestamp": "2026-01-28T10:55:00",
+      "clientName": "Ígor Frolov",
+      "accountNumber": "ACC-001",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 10400,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 86,
+      "timestamp": "2026-01-27T16:40:00",
+      "clientName": "Monica Giordano",
+      "accountNumber": "ACC-002",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 7100,
+      "equityDisconnect": 7300,
+      "actionType": "Unsubscribe",
+      "status": "New"
+    },
+    {
+      "id": 87,
+      "timestamp": "2026-01-26T11:20:00",
+      "clientName": "Igor Veselov",
+      "accountNumber": "ACC-003",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 13000,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Connecting"
+    },
+    {
+      "id": 88,
+      "timestamp": "2026-01-25T15:05:00",
+      "clientName": "Paola Fontana",
+      "accountNumber": "ACC-004",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 9500,
+      "equityDisconnect": 9650,
+      "actionType": "Unsubscribe",
+      "status": "Active"
+    },
+    {
+      "id": 89,
+      "timestamp": "2026-01-24T13:30:00",
+      "clientName": "Boris Markov",
+      "accountNumber": "ACC-005",
+      "strategyName": "Gamma Scalper",
+      "equityConnect": 8400,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Inactive"
+    },
+    {
+      "id": 90,
+      "timestamp": "2026-01-23T10:15:00",
+      "clientName": "rcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdOzkVGrcNyjUFqbMxiTEpaLwhSDoZKvgRCnYJufQBmXItePAlWHsdO",
+      "accountNumber": "ACC-006",
+      "strategyName": "Delta Swing",
+      "equityConnect": 12000,
+      "equityDisconnect": 12150,
+      "actionType": "Unsubscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 91,
+      "timestamp": "2026-01-22T14:50:00",
+      "clientName": "Dmitri Volkov",
+      "accountNumber": "ACC-007",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 6500,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 92,
+      "timestamp": "2026-01-21T12:35:00",
+      "clientName": "Emily Ferraro",
+      "accountNumber": "ACC-008",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 11200,
+      "equityDisconnect": 11350,
+      "actionType": "Unsubscribe",
+      "status": "Pending"
+    },
+    {
+      "id": 93,
+      "timestamp": "2026-01-20T11:05:00",
+      "clientName": "Michael Pavlov",
+      "accountNumber": "ACC-009",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 9000,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Terminated"
+    },
+    {
+      "id": 94,
+      "timestamp": "2026-01-19T15:45:00",
+      "clientName": "Stefania Lombardi",
+      "accountNumber": "ACC-010",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 7700,
+      "equityDisconnect": 7900,
+      "actionType": "Unsubscribe",
+      "status": "New"
+    },
+    {
+      "id": 95,
+      "timestamp": "2026-01-18T10:25:00",
+      "clientName": "Dènis Novikov",
+      "accountNumber": "ACC-001",
+      "strategyName": "r2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw7IjUv6HiTu5GhSt4FgRs3EfQr2DePq1CdOp0BcNoZAbMnYzaLmXy9KlWx8JkVw",
+      "equityConnect": 10600,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 96,
+      "timestamp": "2026-01-17T16:10:00",
+      "clientName": "Lucia Ferretti",
+      "accountNumber": "ACC-002",
+      "strategyName": "Delta Swing",
+      "equityConnect": 8200,
+      "equityDisconnect": 8400,
+      "actionType": "Unsubscribe",
+      "status": "Withdraw"
+    },
+    {
+      "id": 97,
+      "timestamp": "2026-01-16T13:20:00",
+      "clientName": "Vladimir Petrov",
+      "accountNumber": "ACC-003",
+      "strategyName": "Epsilon Trend",
+      "equityConnect": 12900,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Approved"
+    },
+    {
+      "id": 98,
+      "timestamp": "2026-01-15T11:50:00",
+      "clientName": "Valentina Rossi",
+      "accountNumber": "ACC-004",
+      "strategyName": "Zeta Wave",
+      "equityConnect": 6700,
+      "equityDisconnect": 6900,
+      "actionType": "Unsubscribe",
+      "status": "Inactive"
+    },
+    {
+      "id": 99,
+      "timestamp": "2026-01-14T14:35:00",
+      "clientName": "Alexander Sokolov",
+      "accountNumber": "ACC-005",
+      "strategyName": "Alpha Growth",
+      "equityConnect": 11700,
+      "equityDisconnect": null,
+      "actionType": "Subscribe",
+      "status": "Active"
+    },
+    {
+      "id": 100,
+      "timestamp": "2026-01-13T10:05:00",
+      "clientName": "Daniela Bernardi",
+      "accountNumber": "ACC-006",
+      "strategyName": "Beta Momentum",
+      "equityConnect": 9700,
+      "equityDisconnect": 9850,
+      "actionType": "Unsubscribe",
+      "status": "Connecting"
+    }
+  ],
+  "totalCount": 100,
+  "page": null,
+  "pageSize": null,
+  "totalPages": null
+}
+
+Response headers
+ content-type: application/json; charset=utf-8 
+ date: Thu,16 Apr 2026 06:35:47 GMT 
+ server: Kestrel 
+ transfer-encoding: chunked 
