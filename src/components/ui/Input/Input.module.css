@@ -1,0 +1,84 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.label {
+  font-family: var(--font-family);
+  font-size: var(--font-size-14);
+  font-weight: 600;
+  line-height: var(--line-height-title);
+  color: var(--color-text-80);
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  height: 42px;
+  padding: 8px 10px;
+  background: var(--color-dark-70);
+  border: 1px solid var(--color-dark-60);
+  border-radius: 8px;
+  color: var(--color-text-100);
+  font-family: var(--font-family);
+  font-size: var(--font-size-16);
+  font-weight: 400;
+  line-height: var(--line-height-body);
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.input::placeholder {
+  color: var(--color-text-60);
+}
+
+.input:focus {
+  border-color: var(--color-modal-stroke);
+}
+
+.inputHasToggle {
+  padding-right: 40px;
+}
+
+.inputError {
+  border-color: #e55353;
+}
+
+.toggle {
+  position: absolute;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-60);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 2px;
+  transition: color 0.15s ease;
+}
+
+.toggle:hover {
+  color: var(--color-text-80);
+}
+
+.errorMessage {
+  font-family: var(--font-family);
+  font-size: var(--font-size-12);
+  font-weight: 400;
+  line-height: var(--line-height-body-sm);
+  color: #e55353;
+}
+
+@media (max-width: 767px) {
+  .input {
+    width: 100%;
+  }
+}
